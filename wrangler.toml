@@ -1,0 +1,9 @@
+name = "cartping"
+pages_build_output_dir = "out"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cartping"
+database_id = "967e683b-2a45-45c9-8168-e7e97a5cdfd0"
+migrations_dir = "migrations"
