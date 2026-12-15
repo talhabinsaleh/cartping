@@ -376,7 +376,7 @@ function Settings({ store, demo, onSaved }: { store: Store; demo: boolean; onSav
     if (!demo) await fetch("/api/store", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(f) });
     setState("saved");
     setF((x) => ({ ...x, shopify_secret: "", wa_token: "" }));
-    onSaved();
+    if (!demo) onSaved();
     setTimeout(() => setState("idle"), 2000);
   }
   const input = "w-full border-0 border-b-2 border-line bg-transparent px-0 py-2 outline-none focus:border-ink";
